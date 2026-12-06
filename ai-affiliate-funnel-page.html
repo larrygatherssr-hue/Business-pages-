@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>Powerful AI Funnel — AIBizEngine | AI Builds &amp; Launches Your Online Business</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#050505; --bg2:#0c0c0e; --panel:#121214; --panel2:#18181b;
+    --line:#26262a; --text:#ffffff; --muted:#c9c9ce; --muted2:#9a9aa2;
+    --gold1:#f7dc7a; --gold2:#d4a017; --gold3:#9a6b0d;
+    --red1:#e8121f; --red2:#a8000d;
+    --purple1:#6d28d9; --purple2:#a21caf; --purple3:#d946ef;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .gold{background:linear-gradient(180deg,var(--gold1) 0%,#eec84e 45%,var(--gold2) 70%,var(--gold3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  /* ===== SALE BAR ===== */
+  .salebar{position:sticky;top:0;z-index:50;background:linear-gradient(90deg,var(--red2),var(--red1) 50%,var(--red2));color:#fff}
+  .salebar-in{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;flex-wrap:wrap}
+  .sale-left{display:flex;align-items:center;gap:10px;font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:.14em;font-size:clamp(13px,2.6vw,19px);text-transform:uppercase;white-space:nowrap}
+  .sale-left svg{flex:none}
+  .count{display:flex;align-items:flex-start;gap:6px;font-family:Montserrat,sans-serif}
+  .count .unit{text-align:center;min-width:52px}
+  .count .num{font-size:clamp(24px,5vw,36px);font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+  .count .lab{font-size:10px;font-weight:700;letter-spacing:.18em;opacity:.9;margin-top:2px}
+  .count .colon{font-size:clamp(22px,4vw,32px);font-weight:800;line-height:1;padding-top:1px;opacity:.95}
+  /* ===== HERO ===== */
+  .hero{max-width:980px;margin:0 auto;padding:34px 18px 8px;text-align:center}
+  .logo{font-family:Montserrat,sans-serif;font-weight:900;letter-spacing:.01em;font-size:clamp(24px,5.4vw,46px);text-transform:uppercase;line-height:1.05}
+  .livepill{margin:26px auto 0;max-width:640px;display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;border:1px solid #2e2e33;background:#101012;border-radius:999px;padding:12px 22px}
+  .live-badge{display:inline-flex;align-items:center;gap:9px;border:1.5px solid #8a6d1f;border-radius:999px;padding:7px 16px 7px 12px;font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:.16em;font-size:14px;color:var(--gold1);background:rgba(212,160,23,.08)}
+  .dot{width:13px;height:13px;border-radius:50%;background:#eec84e;box-shadow:0 0 0 0 rgba(238,200,78,.6);animation:pulse 1.6s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(238,200,78,.55)}70%{box-shadow:0 0 0 10px rgba(238,200,78,0)}100%{box-shadow:0 0 0 0 rgba(238,200,78,0)}}
+  @media (prefers-reduced-motion:reduce){.dot{animation:none} html{scroll-behavior:auto}}
+  .spots{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(14px,3vw,19px);letter-spacing:.02em;text-transform:uppercase;line-height:1.35}
+  .spots .n3{color:var(--gold1)}
+  h1.headline{font-family:Montserrat,sans-serif;font-weight:900;text-transform:uppercase;line-height:1.12;letter-spacing:.005em;font-size:clamp(30px,6.6vw,58px);margin:34px 0 0}
+  .subcopy{margin:30px auto 0;max-width:820px;font-size:clamp(18px,3.4vw,28px);line-height:1.5;color:#d7d7db}
+  .subcopy strong{color:#fff;font-weight:800}
+  /* ===== CTA ===== */
+  .cta-wrap{max-width:760px;margin:34px auto 0;padding:0 18px;text-align:center}
+  .cta{display:block;width:100%;text-decoration:none;text-align:center;font-family:Montserrat,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.01em;font-size:clamp(21px,4.6vw,34px);line-height:1.2;color:#fff;padding:24px 20px;border-radius:14px;background:linear-gradient(135deg,var(--purple1) 0%,var(--purple2) 55%,var(--purple3) 130%);box-shadow:0 12px 40px rgba(162,28,175,.45),inset 0 1px 0 rgba(255,255,255,.25);border:1px solid rgba(255,255,255,.14)}
+  .cta:active{transform:translateY(1px)}
+  .cta small{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;opacity:.92;margin-top:7px;text-transform:uppercase}
+  .cta-note{margin:14px 0 0;color:var(--muted2);font-size:14px}
+  /* ===== SECTIONS ===== */
+  section.blk{max-width:980px;margin:0 auto;padding:56px 18px 0}
+  .kicker{font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:13px;color:var(--gold1);text-align:center;margin:0 0 10px}
+  h2{font-family:Montserrat,sans-serif;font-weight:900;text-transform:uppercase;text-align:center;font-size:clamp(24px,4.8vw,38px);line-height:1.2;margin:0 0 12px}
+  .lede{text-align:center;color:var(--muted);max-width:680px;margin:0 auto;font-size:17px;line-height:1.6}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}
+  .card h3{font-family:Montserrat,sans-serif;font-weight:800;font-size:18px;margin:0 0 8px;text-transform:uppercase;letter-spacing:.02em}
+  .card p{color:var(--muted);line-height:1.6;margin:0;font-size:15.5px}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;text-align:left}
+  .step .num{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--purple1),var(--purple2));display:grid;place-items:center;font-family:Montserrat,sans-serif;font-weight:900;font-size:17px;margin-bottom:14px}
+  .step h3{font-family:Montserrat,sans-serif;font-size:16.5px;font-weight:800;margin:0 0 7px;text-transform:uppercase}
+  .step p{color:var(--muted);font-size:15px;line-height:1.6;margin:0}
+  ul.checks{list-style:none;margin:26px auto 0;padding:0;max-width:720px;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}
+  ul.checks li{display:flex;gap:11px;align-items:flex-start;font-size:16px;line-height:1.5;color:#e8e8eb;padding:11px 0;border-bottom:1px solid #1c1c1f}
+  ul.checks svg{flex:none;margin-top:3px}
+  /* FAQ */
+  details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:12px}
+  summary{font-family:Montserrat,sans-serif;font-weight:800;font-size:16.5px;cursor:pointer;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  details p{color:var(--muted);line-height:1.65;margin:10px 0 2px;font-size:15.5px}
+  footer{max-width:880px;margin:64px auto 0;padding:28px 18px 44px;border-top:1px solid #1c1c1f;color:#77777f;font-size:12.5px;line-height:1.7;text-align:center}
+  footer .flogo{font-family:Montserrat,sans-serif;font-weight:900;color:#cfcfd4;font-size:16px;letter-spacing:.02em;margin-bottom:12px}
+  @media (max-width:680px){
+    .grid2,.steps,ul.checks{grid-template-columns:1fr}
+    .salebar-in{justify-content:center;text-align:center}
+    .livepill{gap:10px;padding:12px 14px}
+  }
+</style>
+</head>
+<body>
+
+<!-- SALE BAR -->
+<div class="salebar" role="banner">
+  <div class="salebar-in">
+    <div class="sale-left">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5" stroke="#fff" stroke-width="2.2"/><path d="M12 7v5l3.5 2" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Launch Offer Ends Tonight</span>
+    </div>
+    <div class="count" aria-label="Countdown to end of launch offer tonight">
+      <div class="unit"><div class="num" id="cd-h">04</div><div class="lab">HRS</div></div>
+      <div class="colon">:</div>
+      <div class="unit"><div class="num" id="cd-m">08</div><div class="lab">MIN</div></div>
+      <div class="colon">:</div>
+      <div class="unit"><div class="num" id="cd-s">53</div><div class="lab">SEC</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="logo">Powerful <span class="gold">AI Funnel</span></div>
+
+  <div class="livepill">
+    <span class="live-badge"><span class="dot" aria-hidden="true"></span>LIVE</span>
+    <span class="spots">Launch Offer Open <span class="n3">Today Only</span> — <span id="dayname">Monday</span></span>
+  </div>
+
+  <h1 class="headline">
+    Let <span class="gold">AI</span> Build &amp; Launch Your <span class="gold">Online Business</span> — Fast
+  </h1>
+
+  <p class="subcopy">AIBizEngine is an <strong>AI business-building tool</strong> that handles the heavy lifting for you — your pages, your copy, and your setup — so you can go from idea to a <strong>live online business</strong> without hiring a team or learning tech.</p>
+</header>
+
+<div class="cta-wrap">
+  <!-- PASTE-LARRYS-JVZOO-HOPLINK-HERE -->
+  <a class="cta" href="#">Get AIBizEngine Now
+    <small>Start Building My Business &rarr;</small>
+  </a>
+  <p class="cta-note">Instant access after checkout &middot; Beginner friendly &middot; No product of your own required</p>
+</div>
+
+<!-- WHY AN AI BUILDER -->
+<section class="blk">
+  <p class="kicker">Why AIBizEngine</p>
+  <h2>An AI Business Builder Does The Hard Parts</h2>
+  <p class="lede">Starting an online business normally means weeks of pages, copy, tools, and tech headaches. AIBizEngine puts AI to work on those jobs so you can focus on launching.</p>
+  <div class="grid2">
+    <div class="card"><h3>Skip The Blank Page</h3><p>Instead of staring at an empty screen, you start from an AI-built foundation — your business pages and sales copy drafted for you, ready to review and make your own.</p></div>
+    <div class="card"><h3>No Tech Skills Needed</h3><p>No coding, no web design, no stitching together a dozen tools. The setup is guided step by step, in plain language, from inside one dashboard.</p></div>
+    <div class="card"><h3>Launch In Days, Not Months</h3><p>The work that usually drags a launch out for weeks — writing, building, connecting the pieces — is compressed into a fast, guided process you can move through at your own pace.</p></div>
+    <div class="card"><h3>No Product? No Problem</h3><p>You do not need to invent, stock, or ship a product to get started. Build your business around offers that already exist while AI handles the storefront work.</p></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="blk">
+  <p class="kicker">Simple By Design</p>
+  <h2>How It Works</h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3>Get Access</h3><p>Click the button on this page and complete your checkout on the secure order page. Your login details are delivered by email right after.</p></div>
+    <div class="step"><div class="num">2</div><h3>Tell The AI Your Idea</h3><p>Answer a few guided questions about the business you want. That is the input the AI uses to start building — it takes just a few minutes.</p></div>
+    <div class="step"><div class="num">3</div><h3>Review &amp; Launch</h3><p>Look over what the AI built, adjust anything you like, and put your business live. Share your link and start bringing in visitors.</p></div>
+  </div>
+
+  <ul class="checks">
+    <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#d4a017"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke="#050505" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>AI-built business pages, drafted for you</li>
+    <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#d4a017"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke="#050505" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Sales copy written by AI in your voice</li>
+    <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#d4a017"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke="#050505" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Guided setup — no coding or design skills</li>
+    <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#d4a017"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke="#050505" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Works even if you have no product yet</li>
+    <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#d4a017"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke="#050505" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>One dashboard instead of a pile of separate tools</li>
+    <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#d4a017"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke="#050505" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Built for beginners starting their first business</li>
+  </ul>
+</section>
+
+<div class="cta-wrap" style="margin-top:52px">
+  <!-- PASTE-LARRYS-JVZOO-HOPLINK-HERE -->
+  <a class="cta" href="#">Yes! I Want AIBizEngine
+    <small>Build My Business With AI &rarr;</small>
+  </a>
+  <p class="cta-note">Launch offer pricing ends when tonight&rsquo;s timer hits zero.</p>
+</div>
+
+<!-- FAQ -->
+<section class="blk">
+  <p class="kicker">Questions</p>
+  <h2>Before You Start</h2>
+  <details><summary>What exactly is AIBizEngine?</summary><p>It is an AI-powered business-building tool. You tell it about the business you want to start, and it helps build the core pieces — pages, copy, and setup — inside one guided dashboard.</p></details>
+  <details><summary>Do I need experience or tech skills?</summary><p>No. AIBizEngine is built for beginners. The process is guided step by step, and there is no coding or web design involved.</p></details>
+  <details><summary>Do I need my own product?</summary><p>No. You can build your business around existing offers, so there is nothing to invent, stock, or ship while you get launched.</p></details>
+  <details><summary>How do I get access after I buy?</summary><p>Checkout is completed on the secure order page that opens when you click any button on this page. Your access details are then delivered to the email address you use at checkout.</p></details>
+  <details><summary>How fast can I launch?</summary><p>That depends on you. The AI handles the building and writing, so most of the setup work can be done in days rather than the weeks a manual build usually takes. Your results depend on the effort you put in and the business you choose to build.</p></details>
+</section>
+
+<div class="cta-wrap" style="margin-top:52px">
+  <!-- PASTE-LARRYS-JVZOO-HOPLINK-HERE -->
+  <a class="cta" href="#">Get Started With AIBizEngine<small>Launch Offer Ends Tonight — Start Now</small></a>
+</div>
+
+<footer>
+  <div class="flogo">POWERFUL <span class="gold">AI FUNNEL</span></div>
+  <p>Affiliate disclosure: This page promotes AIBizEngine and contains affiliate links. If you buy through a link on this page, the page owner may earn a commission at no extra cost to you. Earnings disclaimer: AIBizEngine is a business-building tool, not an income guarantee. Building any business involves risk and effort, individual results vary, and no specific earnings are promised or implied.</p>
+  <p>&copy; 2026. All rights reserved. AIBizEngine is a product of its respective owner; this page is an independent affiliate promotion.</p>
+</footer>
+
+<script>
+(function(){
+  // Countdown to midnight tonight (local time)
+  var h=document.getElementById('cd-h'), m=document.getElementById('cd-m'), s=document.getElementById('cd-s');
+  function pad(n){return (n<10?'0':'')+n;}
+  function tick(){
+    var now=new Date(); var end=new Date(now); end.setHours(23,59,59,999);
+    var diff=Math.max(0,end-now);
+    var hh=Math.floor(diff/3600000), mm=Math.floor(diff%3600000/60000), ss=Math.floor(diff%60000/1000);
+    h.textContent=pad(hh); m.textContent=pad(mm); s.textContent=pad(ss);
+  }
+  tick(); setInterval(tick,1000);
+  // Day name in the scarcity pill = today
+  var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  document.getElementById('dayname').textContent=days[new Date().getDay()];
+})();
+</script>
+</body>
+</html>
