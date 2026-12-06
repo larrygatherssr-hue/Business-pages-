@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>AI Business Broker — Get Matched to HighLevel or Systeme.io</title>
+<meta name="description" content="A dedicated broker funnel that routes your business to HighLevel or Systeme.io. Take the 60-second match quiz — the vendor runs your demo and closes the sale." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F2ED;
+  --bg-2:#ECE9E1;
+  --surface:#FFFFFF;
+  --surface-2:#F9F8F4;
+  --ink:#131A22;
+  --ink-2:#2B3644;
+  --muted:#5B6774;
+  --line:#DDD8CB;
+  --line-strong:#C9C2B0;
+  --teal:#0B6B4F;
+  --teal-dark:#074A36;
+  --teal-bg:#E6F2ED;
+  --amber:#9A6B12;
+  --amber-bg:#FBF0D3;
+  --amber-line:#E8D194;
+  --navy:#13233F;
+  --navy-2:#1B335C;
+  --radius:14px;
+  --radius-lg:20px;
+  --shadow:0 10px 30px rgba(19,26,34,.08), 0 2px 8px rgba(19,26,34,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#101412;
+    --bg-2:#151A17;
+    --surface:#1A201C;
+    --surface-2:#202722;
+    --ink:#EEEBE2;
+    --ink-2:#D8D5CB;
+    --muted:#9AA69E;
+    --line:#2E3831;
+    --line-strong:#3E4A41;
+    --teal:#3ECF9E;
+    --teal-dark:#7FE3C1;
+    --teal-bg:#17352A;
+    --amber:#E8C86A;
+    --amber-bg:#332B12;
+    --amber-line:#5C4E1E;
+    --navy:#0E1626;
+    --navy-2:#16233E;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+a{color:var(--teal)}
+img,svg{display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.topbar{border-bottom:1px solid var(--line);background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(8px);position:sticky;top:0;z-index:20}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand-mark{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#F5D67A;display:grid;place-items:center;flex:none}
+.brand-name{font-family:"Archivo",sans-serif;font-weight:800;font-size:17px;letter-spacing:-.01em;line-height:1.1}
+.brand-sub{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.topnav{display:none;gap:22px;font-size:14px;font-weight:600}
+.topnav a{color:var(--ink-2);text-decoration:none}
+.topnav a:hover{color:var(--teal)}
+.top-cta{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px;white-space:nowrap}
+@media(min-width:760px){.topnav{display:flex}}
+
+/* HERO */
+.hero{padding:44px 0 8px}
+.hero-grid{display:grid;gap:28px}
+@media(min-width:920px){.hero-grid{grid-template-columns:1.15fr .85fr;gap:36px;align-items:start}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700;color:var(--ink-2)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--teal);display:block}
+.hero h1{font-size:42px;font-weight:800;margin:18px 0 16px}
+@media(min-width:760px){.hero h1{font-size:58px}}
+.hero h1 em{font-style:normal;color:var(--teal);box-decoration-break:clone}
+.lede{font-size:18px;color:var(--muted);max-width:36em;margin:0 0 22px}
+.lede strong{color:var(--ink)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;font-size:15px;text-decoration:none;border-radius:999px;padding:14px 22px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--teal);color:#fff}
+@media (prefers-color-scheme: dark){.btn-primary{color:#07231A}}
+.btn-primary:hover{background:var(--teal-dark)}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line-strong)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-2)}
+.btn-amber{background:#E9B949;color:#231A00}
+.hero-note{font-size:13.5px;color:var(--muted);display:flex;gap:8px;align-items:flex-start;max-width:34em}
+.hero-note svg{flex:none;margin-top:2px;color:var(--teal)}
+
+/* Broker card */
+.broker-card{background:var(--navy);color:#EAF0FF;border-radius:var(--radius-lg);padding:24px;box-shadow:var(--shadow)}
+.broker-card h3{color:#fff;font-size:19px;margin-bottom:6px}
+.broker-card p{color:#B9C6E2;font-size:14.5px;margin:0 0 18px}
+.broker-row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-top:1px solid rgba(255,255,255,.12)}
+.broker-row:first-of-type{border-top:0;padding-top:2px}
+.broker-row dt{font-size:13px;color:#9FB0D1;font-weight:600}
+.broker-row dd{margin:0;text-align:right;font-weight:700;font-size:14px;color:#fff}
+.broker-row dd span{display:block;font-weight:500;color:#F5D67A;font-size:13px}
+.disclosure{margin-top:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:12px 14px;font-size:13px;color:#CBD6EE;line-height:1.55}
+
+/* Stats strip */
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0 8px}
+@media(min-width:760px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.stat b{font-family:"Archivo",sans-serif;font-size:26px;display:block;line-height:1}
+.stat span{font-size:13px;color:var(--muted);font-weight:600}
+
+/* Sections */
+.section{padding:52px 0 8px}
+.section-head{max-width:42em;margin-bottom:24px}
+.section-head h2{font-size:32px;font-weight:800;margin-bottom:10px}
+@media(min-width:760px){.section-head h2{font-size:38px}}
+.section-head p{color:var(--muted);font-size:16.5px;margin:0}
+.kicker{font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+
+/* Steps */
+.steps{display:grid;gap:14px}
+@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:22px}
+.step-num{width:36px;height:36px;border-radius:50%;background:var(--teal-bg);color:var(--teal);display:grid;place-items:center;font-family:"Archivo",sans-serif;font-weight:800;margin-bottom:14px}
+.step h3{font-size:18px;margin-bottom:8px}
+.step p{color:var(--muted);font-size:14.5px;margin:0}
+
+/* Quiz */
+.quiz-shell{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.quiz-top{background:var(--surface-2);border-bottom:1px solid var(--line);padding:18px 22px;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+.quiz-top h3{font-size:18px}
+.quiz-top p{margin:2px 0 0;color:var(--muted);font-size:13.5px}
+.progress{height:8px;background:var(--bg-2);border-radius:999px;overflow:hidden;min-width:140px;flex:1;max-width:280px}
+.progress i{display:block;height:100%;background:var(--teal);border-radius:999px;transition:width .35s ease;width:25%}
+.quiz-body{padding:22px}
+.q-label{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.q-title{font-family:"Archivo",sans-serif;font-size:22px;font-weight:700;line-height:1.25;margin-bottom:16px}
+.options{display:grid;gap:10px}
+@media(min-width:640px){.options{grid-template-columns:1fr 1fr}}
+.option{display:flex;gap:12px;align-items:flex-start;text-align:left;background:var(--surface-2);border:1.5px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;font-family:inherit;color:var(--ink);width:100%}
+.option:hover{border-color:var(--teal)}
+.option.selected{border-color:var(--teal);background:var(--teal-bg)}
+.option input{margin-top:3px;accent-color:var(--teal);width:18px;height:18px;flex:none}
+.option b{display:block;font-size:15px;line-height:1.3}
+.option span{font-size:13.5px;color:var(--muted);line-height:1.45;display:block;margin-top:3px}
+.quiz-foot{display:flex;justify-content:space-between;gap:12px;margin-top:20px;flex-wrap:wrap}
+.btn-small{padding:11px 18px;font-size:14px}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.result{display:none}
+.result.show{display:block}
+.result-badge{display:inline-flex;gap:8px;align-items:center;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:7px 12px;border-radius:999px;margin-bottom:14px}
+.result-badge.hl{background:var(--teal-bg);color:var(--teal)}
+.result-badge.sio{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-line)}
+.result h3{font-size:28px;margin-bottom:10px}
+.result p{color:var(--muted);max-width:38em}
+.why{background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+.why h4{margin:0 0 10px;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+.why ul{margin:0;padding-left:18px;color:var(--ink-2);font-size:14.5px}
+.why li{margin:6px 0}
+.result-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.alt-link{font-size:14px;font-weight:600;align-self:center}
+
+/* Compare */
+.compare{display:grid;gap:16px}
+@media(min-width:860px){.compare{grid-template-columns:1fr 1fr}}
+.vendor{border-radius:var(--radius-lg);padding:24px;border:1px solid var(--line);background:var(--surface);display:flex;flex-direction:column}
+.vendor.hl{border-top:5px solid var(--teal)}
+.vendor.sio{border-top:5px solid #E9B949}
+.vendor-tag{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.vendor.hl .vendor-tag{color:var(--teal)} .vendor.sio .vendor-tag{color:var(--amber)}
+.vendor h3{font-size:24px;margin-bottom:8px}
+.vendor .price{font-family:"Archivo",sans-serif;font-size:15px;font-weight:700;margin:12px 0 4px}
+.vendor .price small{color:var(--muted);font-weight:500}
+.vendor p.desc{color:var(--muted);font-size:14.5px;margin:0}
+.vendor ul{list-style:none;padding:0;margin:16px 0 20px;display:grid;gap:9px;font-size:14.5px;color:var(--ink-2)}
+.vendor ul li{display:flex;gap:9px}
+.vendor ul svg{flex:none;margin-top:3px;color:var(--teal)}
+.vendor.sio ul svg{color:var(--amber)}
+.vendor .btn{margin-top:auto}
+.vendor .sub-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:13.5px;font-weight:600}
+.earn{margin-top:14px;background:var(--surface-2);border:1px dashed var(--line-strong);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--muted);line-height:1.55}
+.earn strong{color:var(--ink)}
+
+/* Reroute */
+.reroute{display:grid;gap:14px}
+@media(min-width:820px){.reroute{grid-template-columns:1fr 1fr}}
+.route-card{border-radius:var(--radius-lg);padding:22px;border:1px solid var(--line)}
+.route-card.from-hl{background:var(--teal-bg)}
+.route-card.from-sio{background:var(--amber-bg);border-color:var(--amber-line)}
+.route-card h3{font-size:19px;margin-bottom:8px}
+.route-card p{font-size:14.5px;color:var(--ink-2);margin:0 0 16px}
+.route-arrow{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:13px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:12px}
+
+/* FAQ */
+.faq{display:grid;gap:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+summary{font-weight:700;cursor:pointer;font-family:"Archivo",sans-serif;font-size:16px}
+details p{color:var(--muted);font-size:14.5px;margin:10px 0 0;max-width:44em}
+
+/* Final */
+.final{background:var(--navy);color:#EAF0FF;border-radius:22px;padding:28px;margin:52px 0 20px}
+@media(min-width:760px){.final{padding:36px}}
+.final h2{color:#fff;font-size:30px;margin-bottom:10px}
+.final p{color:#B9C6E2;max-width:38em;margin:0 0 20px}
+.final .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+footer{padding:26px 0 40px;color:var(--muted);font-size:13px;line-height:1.6;border-top:1px solid var(--line);margin-top:32px}
+footer a{color:var(--muted);text-decoration:underline}
+.noscript{background:var(--amber-bg);border:1px solid var(--amber-line);border-radius:12px;padding:14px 16px;font-size:14px;margin-top:14px}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="AI Business Broker home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/><circle cx="12" cy="12" r="3"/></svg>
+      </span>
+      <span><span class="brand-name">AI Business Broker</span><br><span class="brand-sub">Independent Referral Service</span></span>
+    </a>
+    <nav class="topnav" aria-label="Page sections">
+      <a href="#match">Find your match</a>
+      <a href="#compare">Compare</a>
+      <a href="#reroute">Switch &amp; re-route</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="top-cta" href="#match">Take the quiz
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i> Dedicated broker funnel — not a $27 “clone”</span>
+        <h1>You bring the business.<br>We route you to the <em>right AI platform.</em><br>The vendor closes the sale.</h1>
+        <p class="lede">Most businesses do not need ten tools. They need <strong>one system for leads, follow-up, funnels, and sales</strong> — set up correctly. This broker matches you to <strong>HighLevel</strong> or <strong>Systeme.io</strong> in about 60 seconds, then that vendor’s own team runs your demo, trial, and onboarding.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#match">Start the 60-second match
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#compare">Compare both platforms first</a>
+        </div>
+        <p class="hero-note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span><strong style="color:var(--ink)">Straight terms:</strong> There is no phantom sales team and no five-minute clone. You get a real recommendation, a real free trial, and a real vendor demo. If you buy through a link here, the broker earns a recurring commission from the vendor — at no extra cost to you. That is disclosed on every card below.</span>
+        </p>
+      </div>
+
+      <aside class="broker-card" aria-label="How the broker is paid">
+        <h3>How this broker works — and gets paid</h3>
+        <p>AI Business Broker does not sell you the software and does not take your payment. It routes you. The vendor sells, supports, and bills you directly.</p>
+        <dl style="margin:0">
+          <div class="broker-row"><dt>HighLevel route</dt><dd>40% recurring<span>$38.80 – $198.80 / mo per client</span></dd></div>
+          <div class="broker-row"><dt>Systeme.io route</dt><dd>60% recurring for life<span>$10.20 – $58.20 / mo per client</span></dd></div>
+          <div class="broker-row"><dt>Your cost</dt><dd>Same vendor price<span>No broker markup, ever</span></dd></div>
+          <div class="broker-row"><dt>Who closes?</dt><dd>The vendor<span>Demo, trial &amp; onboarding</span></dd></div>
+        </dl>
+        <div class="disclosure">Already on one platform and outgrowing it — or paying for more than you use? Use the <a href="#reroute" style="color:#F5D67A">re-route section</a> below to switch in the right direction.</div>
+      </aside>
+    </div>
+
+    <div class="wrap">
+      <div class="stats" aria-label="Platform facts">
+        <div class="stat"><b>14–30 days</b><span>Free trial, depending on route</span></div>
+        <div class="stat"><b>$0 to start</b><span>Systeme.io free plan — paid from $17/mo</span></div>
+        <div class="stat"><b>$97 / mo</b><span>HighLevel Starter — full CRM + AI</span></div>
+        <div class="stat"><b>2 platforms</b><span>One honest match, no tool sprawl</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">The process</div>
+        <h2 id="how-h">Three steps. No pressure call with a broker.</h2>
+        <p>The quiz does the sorting. The vendor does the selling and the setup help. You keep control of the decision the whole way.</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="step-num">1</div>
+          <h3>Answer 4 questions</h3>
+          <p>What you sell, how you get clients, what you need most, and what you can spend. Takes about a minute — no email required to see your result.</p>
+        </article>
+        <article class="step">
+          <div class="step-num">2</div>
+          <h3>Get your routed match</h3>
+          <p>You will see exactly why you were matched — and the other platform stays one click away if you disagree. No hidden routing.</p>
+        </article>
+        <article class="step">
+          <div class="step-num">3</div>
+          <h3>Vendor demo &amp; trial close it</h3>
+          <p>Start the free trial or book the vendor’s live demo / bootcamp. Their team answers product questions and onboards you. The broker commission is paid by the vendor out of their margin.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="section" id="match" aria-labelledby="match-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Broker router</div>
+        <h2 id="match-h">Find your match</h2>
+        <p>Answer honestly. If your answers point both ways, the result will say so and show you both routes with the deciding factor.</p>
+      </div>
+
+      <div class="quiz-shell">
+        <div class="quiz-top">
+          <div><h3 id="quiz-step-title">Question 1 of 4</h3><p id="quiz-step-sub">Your answers stay in this tab — nothing is sent anywhere.</p></div>
+          <div class="progress" aria-hidden="true"><i id="progress-bar"></i></div>
+        </div>
+        <div class="quiz-body">
+          <div id="quiz-live">
+            <div class="q-label" id="q-label">About your business</div>
+            <div class="q-title" id="q-title">What best describes your business?</div>
+            <div class="options" id="options" role="radiogroup" aria-label="Quiz options"></div>
+            <div class="quiz-foot">
+              <button class="btn btn-ghost btn-small" id="btn-back" type="button">Back</button>
+              <button class="btn btn-primary btn-small" id="btn-next" type="button" disabled>Continue
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="result" id="result" aria-live="polite">
+            <span class="result-badge" id="result-badge">Your match</span>
+            <h3 id="result-title"></h3>
+            <p id="result-desc"></p>
+            <div class="why"><h4>Why the broker routed you here</h4><ul id="result-why"></ul></div>
+            <div class="result-actions" id="result-actions"></div>
+            <div class="quiz-foot">
+              <button class="btn btn-ghost btn-small" id="btn-restart" type="button">Retake the quiz</button>
+              <a class="alt-link" href="#compare">Or compare both side by side</a>
+            </div>
+          </div>
+
+          <noscript><div class="noscript">The quiz needs JavaScript. You can go direct instead: <a href="https://www.gohighlevel.com/pricing?fp_ref=larry-4715f6" target="_blank" rel="noopener">HighLevel pricing &amp; trial</a> or <a href="https://systeme.io/?sa=sa0013066125c2fd00134149bd0f6fb0dc9db6b889" target="_blank" rel="noopener">Systeme.io</a>.</div></noscript>
+        </div>
+      </div>
+
+      <div style="display:grid;gap:12px;margin-top:14px" id="quick-routes">
+        <div style="display:grid;gap:12px;grid-template-columns:1fr" class="quick-grid">
+          <style>@media(min-width:760px){.quick-grid{grid-template-columns:1fr 1fr !important}}</style>
+          <a href="https://www.gohighlevel.com/pricing?fp_ref=larry-4715f6" target="_blank" rel="noopener sponsored" style="display:flex;justify-content:space-between;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--ink)">
+            <span><strong style="display:block;font-family:Archivo,sans-serif">Skip the quiz — I need clients &amp; follow-up</strong><span style="font-size:13.5px;color:var(--muted)">Agencies, local services, med spas, real estate, home services → HighLevel</span></span>
+            <span aria-hidden="true" style="font-weight:800;color:var(--teal)">→</span>
+          </a>
+          <a href="https://systeme.io/?sa=sa0013066125c2fd00134149bd0f6fb0dc9db6b889" target="_blank" rel="noopener sponsored" style="display:flex;justify-content:space-between;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--ink)">
+            <span><strong style="display:block;font-family:Archivo,sans-serif">Skip the quiz — I need funnels &amp; email on a budget</strong><span style="font-size:13.5px;color:var(--muted)">Coaches, creators, course sellers, solo founders → Systeme.io</span></span>
+            <span aria-hidden="true" style="font-weight:800;color:var(--amber)">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section class="section" id="compare" aria-labelledby="compare-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Side by side</div>
+        <h2 id="compare-h">HighLevel vs. Systeme.io — plainly</h2>
+        <p>Both are real, paying-customer platforms. They are built for different businesses. Picking the wrong one costs more than picking the “cheaper” one.</p>
+      </div>
+      <div class="compare">
+        <article class="vendor hl">
+          <div class="vendor-tag">Route A — All-in-one CRM + AI</div>
+          <h3>HighLevel</h3>
+          <p class="desc">For businesses that live on leads and appointments. Replaces your CRM, pipeline, calendar, texting, email, funnels, and review requests — with AI follow-up built in. Agencies can also resell it in SaaS mode.</p>
+          <div class="price">From $97 / mo <small>· Starter &nbsp;|&nbsp; $297 Unlimited &nbsp;|&nbsp; $497 Founder / Pro</small></div>
+          <div class="price" style="margin-top:2px">14-day free trial <small>· Annual plan = about 2 months free</small></div>
+          <ul>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> Best for: local services, agencies, real estate, clinics, home services</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> CRM, pipelines, calendars, SMS + email, AI employee / follow-up</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> Free live Bootcamp weekdays with a 30-day trial route</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> Choose this if missed leads are costing you sales today</li>
+          </ul>
+          <a class="btn btn-primary" href="https://www.gohighlevel.com/pricing?fp_ref=larry-4715f6" target="_blank" rel="noopener sponsored">See HighLevel pricing &amp; start trial</a>
+          <div class="sub-links">
+            <a href="https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=larry-4715f6" target="_blank" rel="noopener sponsored">Free Bootcamp + 30-day trial</a>
+            <a href="https://gohighlevel.com/annual?fp_ref=larry-4715f6" target="_blank" rel="noopener sponsored">Annual pricing</a>
+            <a href="https://founder.gohighlevel.com/?fp_ref=larry-4715f6" target="_blank" rel="noopener sponsored">Founder plan ($497)</a>
+          </div>
+          <div class="earn"><strong>Broker disclosure:</strong> The broker earns 40% recurring on HighLevel — $38.80/mo on Starter, $118.80/mo on Unlimited, $198.80/mo on Founder — paid by HighLevel, not added to your bill. 90-day cookie, last click.</div>
+        </article>
+
+        <article class="vendor sio">
+          <div class="vendor-tag">Route B — Funnels, email &amp; courses</div>
+          <h3>Systeme.io</h3>
+          <p class="desc">For lean businesses that sell with content, funnels, and email. Build pages, send campaigns, sell courses and digital products, and run affiliates — without paying for a full CRM you will not use yet.</p>
+          <div class="price">From $17 / mo <small>· Startup &nbsp;|&nbsp; $47 Webinar &nbsp;|&nbsp; $97 Unlimited</small></div>
+          <div class="price" style="margin-top:2px">Free plan to start <small>· Upgrade only when you outgrow it</small></div>
+          <ul>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> Best for: coaches, creators, course sellers, digital products, solo founders</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> Funnels, email marketing, blogs, courses, affiliate management</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> Lowest real starting cost of the two routes</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> Choose this if budget is tight and you mainly need to sell online</li>
+          </ul>
+          <a class="btn btn-amber" href="https://systeme.io/?sa=sa0013066125c2fd00134149bd0f6fb0dc9db6b889" target="_blank" rel="noopener sponsored">Start on Systeme.io</a>
+          <div class="sub-links">
+            <a href="https://systeme.io/?sa=sa0013066125c2fd00134149bd0f6fb0dc9db6b889" target="_blank" rel="noopener sponsored">See plans &amp; free starter</a>
+          </div>
+          <div class="earn"><strong>Broker disclosure:</strong> The broker earns 60% recurring for life on Systeme.io — $10.20/mo on the $17 plan, $28.20/mo on $47, $58.20/mo on $97 — paid by Systeme.io, not added to your bill.</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REROUTE -->
+  <section class="section" id="reroute" aria-labelledby="reroute-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Re-route</div>
+        <h2 id="reroute-h">Already picked one? Switch direction when it makes sense.</h2>
+        <p>A broker’s job does not end at the first sale. If the platform stops fitting, re-route — do not just keep paying.</p>
+      </div>
+      <div class="reroute">
+        <article class="route-card from-sio">
+          <span class="route-arrow">Systeme.io → HighLevel</span>
+          <h3>Outgrown Systeme.io? Upgrade the route.</h3>
+          <p>You are booking appointments, juggling leads in spreadsheets, missing follow-ups, or managing clients for other businesses. That is CRM work — Systeme.io was not built to be your full client system.</p>
+          <a class="btn btn-navy btn-small" href="https://www.gohighlevel.com/pricing?fp_ref=larry-4715f6" target="_blank" rel="noopener sponsored">Re-route to HighLevel — 14-day trial</a>
+          <a class="btn btn-ghost btn-small" href="https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=larry-4715f6" target="_blank" rel="noopener sponsored" style="margin-left:8px">Try the free Bootcamp first</a>
+        </article>
+        <article class="route-card from-hl">
+          <span class="route-arrow">HighLevel → Systeme.io</span>
+          <h3>Paying for HighLevel you barely use? Step down.</h3>
+          <p>You mainly send emails, run one or two funnels, and sell a course or digital product — and the CRM, pipelines, and SaaS features sit untouched. Save the difference and run lean until lead volume forces the upgrade back.</p>
+          <a class="btn btn-navy btn-small" href="https://systeme.io/?sa=sa0013066125c2fd00134149bd0f6fb0dc9db6b889" target="_blank" rel="noopener sponsored">Re-route to Systeme.io — from $17/mo</a>
+        </article>
+      </div>
+      <p style="color:var(--muted);font-size:14px;margin-top:14px">Not sure which direction you are in? <a href="#match">Retake the match quiz</a> with your current situation — answer for the business you have today, not the one you started with.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Straight answers</div>
+        <h2 id="faq-h">Questions a real broker should answer</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Does it cost me more to buy through this page?</summary>
+          <p>No. You pay the vendor’s normal price. HighLevel and Systeme.io pay the broker commission out of their own margin for the referral. That is the entire broker model — and why every commission figure is printed on this page instead of hidden.</p>
+        </details>
+        <details>
+          <summary>Who actually closes the sale and helps me set up?</summary>
+          <p>The vendor does. HighLevel runs live demos, a free weekday Bootcamp, and trial onboarding. Systeme.io onboards you inside its platform with its own support. The broker routes and recommends; it does not demo, bill, or support the software.</p>
+        </details>
+        <details>
+          <summary>Is this the same as those “AI business clone” offers?</summary>
+          <p>No. Those offers charge you upfront for a blueprint and promise a hidden team will close deals for you. Here there is nothing to buy from the broker, no blueprint fee, and no promise of passive income. You start a free trial of a real platform and decide from using it.</p>
+        </details>
+        <details>
+          <summary>What if the quiz matches me wrong?</summary>
+          <p>Both platforms stay linked on this page, with trials on both sides. Start the trial, test it against your real workflow for a week, and re-route using the section above if it does not fit. The trial is the proof — not the quiz.</p>
+        </details>
+        <details>
+          <summary>I run an agency. Which route lets me resell?</summary>
+          <p>HighLevel. Its Unlimited and Founder / Pro plans include SaaS mode, so you can sell the platform itself to your own clients under your brand. Systeme.io has affiliate management for your products, but it is not a white-label CRM you resell as your own software.</p>
+        </details>
+      </div>
+
+      <div class="final">
+        <h2>Stop collecting tools. Get routed once, correctly.</h2>
+        <p>Sixty seconds of questions, one honest match, and a free trial where the vendor has to earn your business. That is the whole funnel.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <a class="btn btn-amber" href="#match">Take the match quiz</a>
+          <a class="btn btn-ghost" href="https://www.gohighlevel.com/?fp_ref=larry-4715f6" target="_blank" rel="noopener sponsored">Visit HighLevel</a>
+          <a class="btn btn-ghost" href="https://systeme.io/?sa=sa0013066125c2fd00134149bd0f6fb0dc9db6b889" target="_blank" rel="noopener sponsored">Visit Systeme.io</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong style="color:var(--ink)">AI Business Broker</strong> — an independent referral service. This page contains affiliate links: if you purchase HighLevel or Systeme.io through them, the broker earns a recurring commission (HighLevel 40%, Systeme.io 60%) at no additional cost to you. Pricing and trial terms shown are the vendors’ published terms as of November 2026 and can change on the vendor’s site — the vendor’s page controls.</p>
+    <p>This is not financial or business advice, and no income is promised or implied. Software results depend on your business, offer, and follow-through.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var HL_PRICING = "https://www.gohighlevel.com/pricing?fp_ref=larry-4715f6";
+  var HL_BOOTCAMP = "https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=larry-4715f6";
+  var SIO = "https://systeme.io/?sa=sa0013066125c2fd00134149bd0f6fb0dc9db6b889";
+
+  var questions = [
+    {
+      label: "About your business",
+      title: "What best describes your business?",
+      options: [
+        { id:"local", title:"Local / service business", desc:"Home services, clinic, salon, legal, real estate — clients book or call you.", hl:2, sio:0 },
+        { id:"agency", title:"Agency / I serve other businesses", desc:"You manage marketing or clients for other companies.", hl:3, sio:0 },
+        { id:"creator", title:"Coach, creator, or course seller", desc:"You sell knowledge, content, coaching, or digital products online.", hl:0, sio:3 },
+        { id:"solo", title:"Solo founder / just getting started", desc:"Small operation, wearing every hat, watching every dollar.", hl:0, sio:2 }
+      ]
+    },
+    {
+      label: "Your biggest bottleneck",
+      title: "What is costing you the most right now?",
+      options: [
+        { id:"leads", title:"Leads go cold — follow-up is inconsistent", desc:"Inquiries come in, but replies, texts, and reminders slip.", hl:3, sio:0 },
+        { id:"booking", title:"Booking & client management is a mess", desc:"Calendars, pipelines, and client records live in too many places.", hl:3, sio:0 },
+        { id:"funnels", title:"I need pages & funnels that actually sell", desc:"No clean way to capture emails and take payment online.", hl:0, sio:3 },
+        { id:"email", title:"I need email marketing & a course home", desc:"A list, campaigns, and somewhere to host what I sell.", hl:0, sio:3 }
+      ]
+    },
+    {
+      label: "What you need most",
+      title: "Pick the toolkit that sounds like you:",
+      options: [
+        { id:"crm", title:"CRM + pipeline + calendar + texting", desc:"One place for every lead, appointment, and conversation — plus AI follow-up.", hl:3, sio:0 },
+        { id:"resell", title:"Software I can resell to my clients", desc:"White-label / SaaS mode so clients pay me monthly.", hl:3, sio:0 },
+        { id:"sellonline", title:"Funnels + email + checkout + courses", desc:"Sell digital products and programs without a big tech stack.", hl:0, sio:3 },
+        { id:"simple", title:"Simple & cheap to start, room to grow", desc:"Start lean now; upgrade later only if the business forces it.", hl:0, sio:2 }
+      ]
+    },
+    {
+      label: "Budget",
+      title: "What monthly software budget is realistic?",
+      options: [
+        { id:"tight", title:"Under $50 / month", desc:"Every dollar counts right now.", hl:0, sio:3 },
+        { id:"mid", title:"$50 – $150 / month", desc:"I will pay for the right system if it replaces other tools.", hl:1, sio:1 },
+        { id:"growth", title:"$150 – $500 / month", desc:"Leads and clients justify a full platform.", hl:3, sio:0 },
+        { id:"trial", title:"Show me the trial first", desc:"Budget depends on seeing it work on my business.", hl:1, sio:1 }
+      ]
+    }
+  ];
+
+  var step = 0;
+  var answers = [];
+  var selected = null;
+
+  var elLabel = document.getElementById('q-label');
+  var elTitle = document.getElementById('q-title');
+  var elOptions = document.getElementById('options');
+  var elStepTitle = document.getElementById('quiz-step-title');
+  var elBar = document.getElementById('progress-bar');
+  var btnBack = document.getElementById('btn-back');
+  var btnNext = document.getElementById('btn-next');
+  var quizLive = document.getElementById('quiz-live');
+  var resultEl = document.getElementById('result');
+
+  function render(){
+    var q = questions[step];
+    elStepTitle.textContent = "Question " + (step+1) + " of " + questions.length;
+    elBar.style.width = ((step+1)/questions.length*100) + "%";
+    elLabel.textContent = q.label;
+    elTitle.textContent = q.title;
+    selected = (answers[step] !== undefined) ? answers[step] : null;
+    elOptions.innerHTML = "";
+    q.options.forEach(function(opt, idx){
+      var b = document.createElement('button');
+      b.type = "button";
+      b.className = "option" + (selected === idx ? " selected" : "");
+      b.setAttribute("role","radio");
+      b.setAttribute("aria-checked", selected === idx ? "true" : "false");
+      b.innerHTML = '<input type="radio" tabindex="-1" ' + (selected===idx?'checked':'') + '><span><b></b><span></span></span>';
+      b.querySelector('b').textContent = opt.title;
+      b.querySelectorAll('span')[1].textContent = opt.desc;
+      b.addEventListener('click', function(){
+        selected = idx;
+        var all = elOptions.querySelectorAll('.option');
+        all.forEach(function(n,i){ n.classList.toggle('selected', i===idx); n.setAttribute('aria-checked', i===idx?'true':'false'); n.querySelector('input').checked = (i===idx); });
+        btnNext.disabled = false;
+      });
+      elOptions.appendChild(b);
+    });
+    btnBack.disabled = (step === 0);
+    btnBack.style.opacity = (step===0 ? ".45" : "1");
+    btnNext.disabled = (selected === null);
+    btnNext.innerHTML = (step === questions.length-1)
+      ? 'See my match <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+      : 'Continue <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  }
+
+  function showResult(){
+    var hl = 0, sio = 0;
+    var whyHL = [], whySIO = [];
+    answers.forEach(function(ai, qi){
+      var opt = questions[qi].options[ai];
+      hl += opt.hl; sio += opt.sio;
+      if (opt.hl >= 2) whyHL.push(opt.title + " — points to a full CRM system.");
+      if (opt.sio >= 2) whySIO.push(opt.title + " — points to a lean funnels-and-email system.");
+    });
+    quizLive.style.display = "none";
+    resultEl.classList.add('show');
+    elStepTitle.textContent = "Your routed match";
+    elBar.style.width = "100%";
+    document.getElementById('quiz-step-sub').textContent = "Based on your 4 answers. Both trials stay open to you either way.";
+
+    var badge = document.getElementById('result-badge');
+    var title = document.getElementById('result-title');
+    var desc = document.getElementById('result-desc');
+    var why = document.getElementById('result-why');
+    var actions = document.getElementById('result-actions');
+    var isHL = hl >= sio;
+    var close = Math.abs(hl - sio) <= 2;
+
+    if (isHL) {
+      badge.className = "result-badge hl"; badge.textContent = "Route A — HighLevel";
+      title.textContent = close ? "HighLevel — by a nose. Test both trials." : "HighLevel is your match.";
+      desc.textContent = "Your business runs on leads, appointments, and follow-up. HighLevel puts your CRM, pipeline, calendar, texting, email, and AI follow-up in one place — and the vendor's team will walk you through it on a live demo and in the free Bootcamp.";
+      why.innerHTML = whyHL.map(function(w){ return "<li>" + w + "</li>"; }).join("") || "<li>Your answers weighted lead handling and client management heaviest.</li>";
+      actions.innerHTML =
+        '<a class="btn btn-primary" href="' + HL_PRICING + '" target="_blank" rel="noopener sponsored">Start HighLevel 14-day free trial</a>' +
+        '<a class="btn btn-ghost" href="' + HL_BOOTCAMP + '" target="_blank" rel="noopener sponsored">Free Bootcamp + 30-day trial</a>' +
+        '<a class="alt-link" href="' + SIO + '" target="_blank" rel="noopener sponsored">See the other route: Systeme.io →</a>';
+    } else {
+      badge.className = "result-badge sio"; badge.textContent = "Route B — Systeme.io";
+      title.textContent = close ? "Systeme.io — by a nose. Test both trials." : "Systeme.io is your match.";
+      desc.textContent = "You mainly need to sell online — funnels, email, checkout, and a home for courses or digital products — without paying for a full CRM before you need one. Start lean on Systeme.io and re-route to HighLevel only when lead volume forces it.";
+      why.innerHTML = whySIO.map(function(w){ return "<li>" + w + "</li>"; }).join("") || "<li>Your answers weighted funnels, email, and budget heaviest.</li>";
+      actions.innerHTML =
+        '<a class="btn btn-amber" href="' + SIO + '" target="_blank" rel="noopener sponsored">Start on Systeme.io — free plan available</a>' +
+        '<a class="alt-link" href="' + HL_PRICING + '" target="_blank" rel="noopener sponsored">See the other route: HighLevel →</a>';
+    }
+    resultEl.scrollIntoView({behavior:"smooth", block:"nearest"});
+  }
+
+  btnNext.addEventListener('click', function(){
+    if (selected === null) return;
+    answers[step] = selected;
+    if (step < questions.length - 1) { step++; render(); }
+    else { showResult(); }
+  });
+  btnBack.addEventListener('click', function(){
+    if (step > 0) { step--; render(); }
+  });
+  document.getElementById('btn-restart').addEventListener('click', function(){
+    step = 0; answers = []; selected = null;
+    resultEl.classList.remove('show');
+    quizLive.style.display = "";
+    document.getElementById('quiz-step-sub').textContent = "Your answers stay in this tab — nothing is sent anywhere.";
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
